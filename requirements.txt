@@ -1,0 +1,4 @@
+Flask
+flask-limiter
+Werkzeug
+gunicorn
